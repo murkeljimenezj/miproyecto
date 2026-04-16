@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- ===== PRIMARY META TAGS ===== -->
+    <title>3DPrint KIWI | Impresión 3D</title>
+    <meta name="title" content="3DPrint KIWI | Impresión 3D">
+    <meta name="description" content="3DPrint KIWI - Aprende sobre impresión 3D de forma fácil y divertida. Tutoriales, galería de creaciones, calculadora de precios y más. ¡Comienza a imprimir tus ideas hoy!">
+    <meta name="keywords" content="impresión 3D, 3D print, tutoriales 3D, diseño 3D, creatividad">
+    <meta name="author" content="3DPrint KIWI">
+    
+    <!-- ===== OPEN GRAPH / FACEBOOK ===== -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tusuario.github.io/tu-repositorio/">
+    <meta property="og:title" content="3DPrint KIWI | Impresión 3D">
+    <meta property="og:description" content="3DPrint KIWI - Aprende sobre impresión 3D de forma fácil y divertida. Tutoriales, galería de creaciones, calculadora de precios y más. ¡Comienza a imprimir tus ideas hoy!">
+    <meta property="og:image" content="https://tusuario.github.io/tu-repositorio/imagenes/logo2.png">
+    
+    <!-- ===== X (TWITTER) ===== -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://tusuario.github.io/tu-repositorio/">
+    <meta property="twitter:title" content="3DPrint KIWI | Impresión 3D">
+    <meta property="twitter:description" content="3DPrint KIWI - Aprende sobre impresión 3D de forma fácil y divertida. Tutoriales, galería de creaciones, calculadora de precios y más. ¡Comienza a imprimir tus ideas hoy!">
+    <meta property="twitter:image" content="https://tusuario.github.io/tu-repositorio/imagenes/logo2.png">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>3DPrint KIWI</h1>
+        
+        <!-- LOGO con picture - SIN lazy (visible al inicio) -->
+        <picture>
+            <!-- Móviles pequeños -->
+            <source media="(max-width: 480px)" srcset="imagenes/logo2.png">
+            <!-- Tablets -->
+            <source media="(max-width: 768px)" srcset="imagenes/logo2.png">
+            <!-- Desktop -->
+            <source media="(min-width: 769px)" srcset="imagenes/logo2.png">
+            <!-- Formato WebP para navegadores modernos -->
+            <source type="image/webp" srcset="imagenes/logo.webp">
+            <!-- Fallback - SIN lazy porque está en el header -->
+            <img src="imagenes/logo2.png" alt="3DPrint KIWI" class="logo-header">
+        </picture>
+        
+        <p>Impresión 3D • Diseño • Creación</p>
+    </header>
+
+    <nav>
+        <a href="#top" title="Ir al inicio de la página">Inicio</a>
+        <a href="#que-es" title="Ir a la sección ¿Qué es la impresión 3D?">¿Qué es?</a>
+        <a href="#sitios" title="Ver mejores sitios para descargar modelos">Sitios</a>
+        <a href="#galeria" title="Ver galería de imágenes impresas en 3D">Galería</a>
+        <a href="#calculadora" title="Usar la calculadora de impresión 3D">Calculadora</a>
+    </nav>
+<main>
+        <!-- ===== SECCIÓN DE VIDEO IMPRESIÓN 3D ===== -->
+<section id="video-impresion" class="video-section">
+    <div class="video-container">
+        <div class="video-texto">
+            <h2>🖨️ Mira cómo se imprime en 3D</h2>
+            <p>Observa el cabezal de la impresora moviéndose con precisión mientras el filamento se derrite y crea la pieza capa por capa.</p>
+            <div class="video-etiquetas">
+                <span>⏱️ 10 segundos</span>
+                <span>🔄 Reproducción continua</span>
+                <span>🔊 Sin sonido</span>
+                <span>🎨 Alta calidad</span>
+            </div>
+        </div>
+        <div class="video-player">
+            <div class="video-wrapper">
+                <video 
+                    autoplay 
+                    muted 
+                    loop 
+                    playsinline
+                    poster="imagenes/cabezal1.png"
+                    class="video-impresion">
+                    <source src="videos/cabezal1.webm" type="video/webm">
+                    <source src="videos/cabezal1.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+                <div class="video-indicador">
+                    🔄 Impresión en proceso
+                </div>
+                <div class="video-play-btn" id="playPauseBtn">
+                    <span>▶️</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    <section class="hero">
+        <div>
+            <h2>¡Imprime tus ideas en 3D!</h2>
+            
+            <!-- IMAGEN PRINCIPAL - SIN lazy (visible al inicio) -->
+            <picture>
+                <source media="(max-width: 480px)" srcset="imagenes/principal1.jpg">
+                <source media="(max-width: 768px)" srcset="imagenes/principal1.jpg">
+                <source media="(min-width: 769px)" srcset="imagenes/principal1.jpg">
+                <source type="image/webp" srcset="imagenes/principal.webp">
+                <!-- SIN lazy - está en el hero visible -->
+                <img src="imagenes/principal1.jpg" alt="Impresión 3D" class="principal-image">
+            </picture>
+            
+            <p>Descubre, diseña y crea objetos increíbles</p>
+            
+            <a href="#que-es" 
+               class="btn-empezar" 
+               title="Comenzar a aprender sobre impresión 3D">
+               Empezar ahora
+            </a>
+        </div>
+    </section>
+
+    <section id="que-es">
+        <h2>¿Qué es la Impresión 3D?</h2>
+        
+        <!-- IMAGEN "QUÉ ES" - SIN lazy (visible al inicio) -->
+        <picture>
+            <source media="(max-width: 480px)" srcset="imagenes/quees.jpg">
+            <source media="(max-width: 768px)" srcset="imagenes/quees.jpg">
+            <source media="(min-width: 769px)" srcset="imagenes/quees.jpg">
+            <source type="image/webp" srcset="imagenes/quees.webp">
+            <!-- SIN lazy - está en primera sección visible -->
+            <img src="imagenes/quees.jpg" alt="¿Qué es la impresión 3D?" class="quees-image">
+        </picture>
+        
+        <p style="text-align:center; max-width:800px; margin:20px auto; font-size:1.2rem;">
+            La impresión 3D es una tecnología que crea objetos físicos capa por capa desde un modelo digital. 
+            Permite fabricar piezas personalizadas con gran libertad de diseño.
+        </p>
+    </section>
+
+    <section id="sitios" style="background:#f9f9f9;">
+        <h2>Mejores sitios para descargar modelos</h2>
+        <div class="cards">
+            
+            <div class="card">
+                <h3>Printables</h3>
+                <p>Modelos de alta calidad y comunidad activa.</p>
+                <a href="https://www.printables.com/?lang=es" 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   title="Visitar Printables - Comunidad de modelos 3D con más de 500,000 diseños gratuitos">
+                   Visitar →
+                </a>
+            </div>
+            
+            <div class="card">
+                <h3>Cults3D</h3>
+                <p>Gran variedad gratuita y premium.</p>
+                <a href="https://cults3d.com/es" 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   title="Visitar Cults3D - Modelos 3D premium y gratuitos de alta calidad">
+                   Visitar →
+                </a>
+            </div>
+            
+            <div class="card">
+                <h3>Thingiverse</h3>
+                <p>La mayor comunidad de modelos gratuitos.</p>
+                <a href="https://www.thingiverse.com/" 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   title="Visitar Thingiverse - La comunidad más grande de modelos 3D gratuitos">
+                   Visitar →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE GALERÍA -->
+    <section id="galeria">
+        <h2>📸 Galería de impresiones</h2>
+        <div class="galeria-grid">
+            
+            <!-- Imagen 1 de galería - CON lazy (requiere scroll) -->
+            <div class="galeria-item">
+                <picture>
+                    <source media="(max-width: 768px)" srcset="imagenes/galeria4.jpg">
+                    <source media="(max-width: 480px)" srcset="imagenes/galeria4.jpg">
+                    <!-- ✅ CON lazy loading - está al final de la página -->
+                    <img src="imagenes/galeria4.jpg" 
+                         alt="Figuras personalizadas en 3D" 
+                         loading="lazy">
+                </picture>
+                <p>Figuras personalizadas</p>
+            </div>
+            
+            <!-- Imagen 2 de galería - CON lazy (requiere scroll) -->
+            <div class="galeria-item">
+                <picture>
+                    <source media="(max-width: 768px)" srcset="imagenes/galeria6.webp">
+                    <source media="(max-width: 480px)" srcset="imagenes/galeria6.webp">
+                    <!-- ✅ CON lazy loading - está al final de la página -->
+                    <img src="imagenes/galeria6.webp" 
+                         alt="Piezas mecánicas impresas en 3D" 
+                         loading="lazy">
+                </picture>
+                <p>Piezas mecánicas</p>
+            </div>
+            
+            <!-- Imagen 3 de galería - CON lazy (requiere scroll) -->
+            <div class="galeria-item">
+                <picture>
+                    <source media="(max-width: 768px)" srcset="imagenes/galeria2.webp">
+                    <source media="(max-width: 480px)" srcset="imagenes/galeria2.webp">
+                    <!-- ✅ CON lazy loading - está al final de la página -->
+                    <img src="imagenes/galeria2.webp" 
+                         alt="Prototipos rápidos en 3D" 
+                         loading="lazy">
+                </picture>
+                <p>Prototipos rápidos</p>
+            </div>
+        </div>
+    </section>
+
+   <!-- Calculadora -->
+<section id="calculadora" class="calculadora-section">
+    <h2>📐 Calculadora de Impresión</h2>
+    <div class="calculadora-container">
+        
+        <div class="campo-formulario">
+            <label for="peso" class="label-calculadora">
+                ⚖️ Peso de la pieza (gramos):
+            </label>
+            <input type="number" 
+                   id="peso" 
+                   placeholder="Ej: 50" 
+                   class="input-calculadora">
+        </div>
+        
+        <div class="campo-formulario">
+            <label for="precio" class="label-calculadora">
+                💰 Precio por gramo ($):
+            </label>
+            <input type="number" 
+                   id="precio" 
+                   value="0.50" 
+                   step="0.10" 
+                   class="input-calculadora">
+        </div>
+        
+        <button id="btnCalcular" class="btn-calcular">
+            💰 Calcular precio
+        </button>
+        
+        <p id="resultado" class="resultado-calculo"></p>
+    </div>
+</section>
+
+    <!-- Opciones interactivas -->
+<section class="botones-interactivos">
+    <h2 class="sr-only">Opciones interactivas</h2>
+    <div class="botones-container">
+        <button id="btnMostrarFecha" class="btn-fecha" title="Mostrar la fecha y hora actual">
+            📅 Mostrar Fecha
+        </button>
+        <button id="btnCambiarTema" class="btn-tema" title="Cambiar entre tema claro y oscuro">
+            🌓 Cambiar Tema
+        </button>
+    </div>
+</section>
+</main>
+    <footer>
+        <p>© 2026 3DPrint KIWI - Hecho con pasión por la impresión 3D</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
